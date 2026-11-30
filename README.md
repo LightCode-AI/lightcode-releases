@@ -17,7 +17,7 @@
 ![Windows x64](https://img.shields.io/badge/Platform-Windows_x64-181818?style=flat-square)
 [![MIT License](https://img.shields.io/badge/License-MIT-181818?style=flat-square)](LICENSE)
 
-[**下载 Windows 版 →**](https://github.com/LightCode-AI/lightcode-releases/releases/download/v0.2.2-rc.1.20261108.2/Lightcode-0.2.2-rc.1.20261108.2-win-x64-unsigned.exe)
+[**下载 Windows 版 →**](https://github.com/LightCode-AI/lightcode-releases/releases/download/v0.2.3-alpha.3.20261130.3/Lightcode-0.2.3-alpha.3.20261130.3-win-x64-unsigned.exe)
 
 [官网](https://lightcode.lcapi.online/lightcode) · [API 状态](https://status.lcapi.online/) · [版本与更新说明](https://github.com/LightCode-AI/lightcode-releases/releases) · [账号与订阅](https://lightcode.lcapi.online/lightcode/subscription) · [问题反馈](https://github.com/LightCode-AI/lightcode-releases/issues)
 
@@ -49,13 +49,19 @@ Lightcode 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-h
 
 | 平台 | 当前版本 | 安装包 |
 | :--- | :--- | :--- |
-| **Windows x64** | `0.2.2-rc.1.20261108.2` · Preview | [下载 .exe · 约 316 MB](https://github.com/LightCode-AI/lightcode-releases/releases/download/v0.2.2-rc.1.20261108.2/Lightcode-0.2.2-rc.1.20261108.2-win-x64-unsigned.exe) |
+| **Windows x64** | `0.2.3-alpha.3.20261130.3` · Preview | [下载 .exe · 约 322 MB](https://github.com/LightCode-AI/lightcode-releases/releases/download/v0.2.3-alpha.3.20261130.3/Lightcode-0.2.3-alpha.3.20261130.3-win-x64-unsigned.exe) |
 
 Lightcode 目前处于预览阶段，功能持续迭代。当前安装包未进行代码签名，Windows 可能显示未知发布者提示。每个 Release 均附带版本说明和 SHA-256 校验文件。
 
 > **建议更新到本版本。** 从 `0.2.1-rc.5.20261031.1` 起可直接在应用内检查更新；更早版本需要手动安装一次。
 
 ### 最新变化
+
+- **内核升级**：内置 [DeepSeek Harness 0.2.3-alpha.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3)，保留 Lightcode 登录、订阅和应用内更新。
+- **插件与协作**：插件页新增「连接器」标签，可管理和测试 MCP 连接；上游改进了 GitHub PR 和 GitLab 合并请求审阅。
+- **插件兼容性**：Web 和桌面升级至 React 19；第三方插件若加载失败，请检查是否支持 DSH Alpha 3。
+
+### 此前的变化
 
 - **品牌显示修复**：恢复正常 Lightcode 图标、字标和窗口标题，不再显示“本地构建”及极小版本号；移除误带入的上游首页鲸鱼装饰。
 - **更新设置简化**：移除更新渠道选择及切换接口，自动更新固定使用安装包自带通道。
@@ -76,13 +82,13 @@ Lightcode 目前处于预览阶段，功能持续迭代。当前安装包未进�
 下载同一 Release 中的 `SHA256SUMS.txt`，在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\Lightcode-0.2.2-rc.1.20261108.2-win-x64-unsigned.exe -Algorithm SHA256
+Get-FileHash .\Lightcode-0.2.3-alpha.3.20261130.3-win-x64-unsigned.exe -Algorithm SHA256
 ```
 
 将输出的 `Hash` 与校验文件中的值比较，两者应一致。当前版本的 SHA-256 为：
 
 ```
-0E60DF611E3B55D4EAE97A662B21FB56474CFF3E9FC0DD3AB7BD881E2FD9B8DA
+B41B68B658ACE27614D9189B52B871F79FC1C3C3F82BDE238AEE99548B60BDE0
 ```
 
 </details>
