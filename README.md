@@ -17,7 +17,7 @@
 ![Windows x64](https://img.shields.io/badge/Platform-Windows_x64-181818?style=flat-square)
 [![MIT License](https://img.shields.io/badge/License-MIT-181818?style=flat-square)](LICENSE)
 
-[**下载 Windows 版 →**](https://github.com/LightCode-AI/lightcode-releases/releases/download/v0.2.3-alpha.3.20261130.3/Lightcode-0.2.3-alpha.3.20261130.3-win-x64-unsigned.exe)
+[**下载 Windows 版 →**](https://github.com/LightCode-AI/lightcode-releases/releases/latest)
 
 [官网](https://lightcode.lcapi.online/lightcode) · [API 状态](https://status.lcapi.online/) · [版本与更新说明](https://github.com/LightCode-AI/lightcode-releases/releases) · [账号与订阅](https://lightcode.lcapi.online/lightcode/subscription) · [问题反馈](https://github.com/LightCode-AI/lightcode-releases/issues)
 
@@ -49,7 +49,7 @@ Lightcode 是基于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-h
 
 | 平台 | 当前版本 | 安装包 |
 | :--- | :--- | :--- |
-| **Windows x64** | `0.2.3-alpha.3.20261130.3` · Preview | [下载 .exe · 约 322 MB](https://github.com/LightCode-AI/lightcode-releases/releases/download/v0.2.3-alpha.3.20261130.3/Lightcode-0.2.3-alpha.3.20261130.3-win-x64-unsigned.exe) |
+| **Windows x64** | Preview | [从最新可用版本下载 .exe](https://github.com/LightCode-AI/lightcode-releases/releases/latest) |
 
 Lightcode 目前处于预览阶段，功能持续迭代。当前安装包未进行代码签名，Windows 可能显示未知发布者提示。每个 Release 均附带版本说明和 SHA-256 校验文件。
 
@@ -57,9 +57,7 @@ Lightcode 目前处于预览阶段，功能持续迭代。当前安装包未进�
 
 ### 最新变化
 
-- **内核升级**：内置 [DeepSeek Harness 0.2.3-alpha.3](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3)，保留 Lightcode 登录、订阅和应用内更新。
-- **插件与协作**：插件页新增「连接器」标签，可管理和测试 MCP 连接；上游改进了 GitHub PR 和 GitLab 合并请求审阅。
-- **插件兼容性**：Web 和桌面升级至 React 19；第三方插件若加载失败，请检查是否支持 DSH Alpha 3。
+- **Windows 启动故障**：`0.2.3-alpha.3.20261130.3` 已撤回作为默认下载；若遇到 `Web RPC failed`，请使用上方最新可用版本入口，不要删除用户资料。
 
 ### 此前的变化
 
@@ -82,14 +80,10 @@ Lightcode 目前处于预览阶段，功能持续迭代。当前安装包未进�
 下载同一 Release 中的 `SHA256SUMS.txt`，在 PowerShell 中运行：
 
 ```powershell
-Get-FileHash .\Lightcode-0.2.3-alpha.3.20261130.3-win-x64-unsigned.exe -Algorithm SHA256
+Get-FileHash .\Lightcode-<版本>-win-x64-unsigned.exe -Algorithm SHA256
 ```
 
-将输出的 `Hash` 与校验文件中的值比较，两者应一致。当前版本的 SHA-256 为：
-
-```
-B41B68B658ACE27614D9189B52B871F79FC1C3C3F82BDE238AEE99548B60BDE0
-```
+将输出的 `Hash` 与同一 Release 的校验文件中对应安装包的值比较，两者应一致。
 
 </details>
 
